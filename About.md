@@ -1,6 +1,8 @@
 ## Goal
 Allow people to communicate and informed about the church event easily.
 
+update by Albert
+
 Features include:
 - Checkin system
 - Church bulletin

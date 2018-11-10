@@ -1,6 +1,6 @@
 ## Layer
 
-Admin UI : [vuejs](https://vuejs.org/)
+Admin UI : [vuejs](https://vuejs.org/), [template](https://github.com/vuejs-templates/webpack)
 
 Client UI : vuejs ([PWA](https://github.com/vuejs-templates/pwa))
 

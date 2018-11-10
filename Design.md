@@ -6,6 +6,9 @@ Client UI : vuejs ([PWA](https://github.com/vuejs-templates/pwa))
 
 API : [loopback](https://loopback.io/)
 
-Database : MySQL ?
+Database : MySQL
+
+Schema:
+
 
 

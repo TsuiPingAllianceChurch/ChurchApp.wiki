@@ -1,3 +1,7 @@
+## API list
+* `/api/get-users`- to get all users.
+Sample link: https://api.myjson.com/bins/13p5ye
+
 ## Stage 1 - Simple Checkin
 
 | Task                                            | Responsible             | Due Date | Status |
